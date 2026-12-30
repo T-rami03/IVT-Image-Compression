@@ -1,3 +1,4 @@
 *.exe
 *.o
 main_before_modularization.cpp
+report/
